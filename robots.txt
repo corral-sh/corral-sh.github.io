@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://corral-sh.github.io/sitemap.xml
+Sitemap: https://corral-sh.github.io/corral/sitemap.xml
